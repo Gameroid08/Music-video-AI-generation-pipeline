@@ -1,0 +1,47 @@
+# Music Video AI — Python dependencies
+# Python 3.12+
+#
+# Install: pip install -r requirements.txt
+#
+# Notes:
+#   - Replicate / Kling / Stable Horde APIs are called via HTTP (requests), no extra package needed.
+#   - Silero VAD is loaded at runtime via torch.hub.load("snakers4/silero-vad"); no pip package needed.
+#   - torch/torchaudio are CPU-only here; swap the index URL for a CUDA build if GPU is available.
+
+#  UI 
+
+PyQt6==6.10.2
+
+#  Audio analysis 
+librosa==0.11.0
+soundfile==0.13.1
+mutagen==1.47.0
+scipy==1.13.1
+
+# PyTorch (CPU) — required for Silero VAD via torch.hub 
+torch==2.10.0
+torchaudio==2.11.0
+
+# NLP / sentiment / lexicon 
+vaderSentiment==3.3.2
+nrclex==4.1.0
+scikit-learn==1.8.0
+wordtangible==0.1.1
+
+# Image processing 
+Pillow==11.1.0
+numpy==2.2.2
+
+# Video assembly 
+moviepy==2.2.1
+imageio-ffmpeg==0.6.0
+
+# Generation APIs 
+huggingface-hub==1.7.2
+requests==2.32.5
+
+# LLM enhancement (storyboard planner + prompt enhancer) 
+openai==2.33.0
+
+# Document generation (dissertation / prompt export) 
+python-docx==1.2.0

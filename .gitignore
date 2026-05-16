@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Generated outputs
+outputs/
+finalVids/
+finalVids - Copy/
+saved/
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.png
+*.jpg
+*.jpeg
+
+# Dissertation / report files
+dissertation_final_submit.docx
+dissertation_final_submit_backup.docx
+dissertation_unpacked/
+23056137-report.docx
+23056137-report.pdf
+*.pdf
+
+# Zip archives
+*.zip
+
+# Office temp files
+~$*
+
+# Environment / secrets
+.env
+*.env
+openAIkey.txt
